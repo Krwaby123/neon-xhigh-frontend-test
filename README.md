@@ -1,8 +1,12 @@
 # neon-xhigh-frontend-test
 
-## 项目结构
+同一提示词下不同模型的前端三维微缩场景（雨天樱花铁路道口）实现对比仓库。
 
-- `sakura_crossing/`：雨天樱花铁路道口微缩三维场景（Three.js + esbuild）
+## 目录说明
+
+- `neon-xhigh/`：Neon xhigh 生成版本（Three.js + esbuild，入口为 `neon-xhigh/sakura_crossing.html`，源码位于 `neon-xhigh/src/`）。
+- `deepseek/`：DeepSeek 生成版本（原生 Three.js 模块化结构，入口为 `deepseek/index.html`，源码位于 `deepseek/src/`）。
+  > **说明**：`deepseek/` 版本共经过**两轮**对话生成；第二轮在明确指出第一轮版本缺点的基础上，以 `neon-xhigh/` 版本作为参考进行了重构与优化。
 
 ## 提示词 (Prompt)
 
